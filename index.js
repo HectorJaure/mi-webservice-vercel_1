@@ -6,8 +6,7 @@ import soap from 'soap';
 const app = express();
 app.use(cors());
 app.use(bodyParser.json());
-
-// --- Configuración de Rutas REST ---
+// --- Configuración de Rutas REST api---
 app.get('/api/hola', (req, res) => {
   res.json({ mensaje: "Hola desde Vercel REST" });
 });
